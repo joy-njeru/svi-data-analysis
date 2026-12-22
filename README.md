@@ -1,4 +1,4 @@
-# svi-data-analysis
+# SVI Data Analysis
 Cleaning, analyzing, and visualizing CDC Social Vulnerability Index data using Python and Pandas
 
 ## Tasks
